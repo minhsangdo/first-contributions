@@ -1,5 +1,6 @@
 
 # Contributors
+-[Do Minh Sang]
 -[Vishal Perla](https://github.com/Vishal-Perla)
 -Isabella Ramirez E.
 -[Akash](https://github.com/Akash-code-0-1)
